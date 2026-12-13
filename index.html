@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نماذج مواقع جاهزة | عرض</title>
+<meta name="description" content="نموذجان لموقعين جاهزين: مطعم مشويات وعيادة أسنان. تصميم سريع، عربي RTL، وحجز على واتساب.">
+<meta name="theme-color" content="#101413">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23101413'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23e8c39e'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:'Cairo';src:url('restaurant/assets/cairo-arabic.woff2') format('woff2');font-weight:200 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-0891,U+0897-08E1,U+08E3-08FF,U+200C-200E,U+2010-2011,U+204F,U+2E41,U+FB50-FDFF,U+FE70-FE74,U+FE76-FEFC}
+@font-face{font-family:'Cairo';src:url('restaurant/assets/cairo-latin.woff2') format('woff2');font-weight:200 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+:root{--ink:#101413;--paper:#f6f4f0;--muted:#6f7674;--line:rgba(16,20,19,.12)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:'Cairo',system-ui,Tahoma,sans-serif;line-height:1.7}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1060px,100% - 40px);margin-inline:auto}
+header{padding-block:clamp(46px,9vw,90px) clamp(26px,4vw,40px)}
+.tag{display:inline-block;font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#9a7b52;border:1px solid rgba(154,123,82,.35);border-radius:999px;padding:6px 14px}
+h1{font-size:clamp(1.8rem,5.6vw,3rem);font-weight:900;letter-spacing:-.02em;margin:18px 0 12px;line-height:1.3}
+.lead{color:var(--muted);font-size:clamp(1rem,2.4vw,1.1rem);max-width:52ch}
+.cards{display:grid;gap:22px;padding-block:clamp(20px,4vw,34px) clamp(50px,9vw,90px)}
+.card{background:#fff;border-radius:24px;overflow:hidden;border:1px solid var(--line);transition:transform .25s,box-shadow .25s;display:block}
+.card:hover{transform:translateY(-4px);box-shadow:0 30px 60px -34px rgba(16,20,19,.5)}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:22px 24px 26px}
+.card h2{font-size:1.3rem;margin:0 0 6px;font-weight:900}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-block-start:14px}
+.chip{font-size:.74rem;font-weight:700;background:rgba(16,20,19,.06);border-radius:999px;padding:4px 11px;color:#414a48}
+.go{display:inline-flex;align-items:center;gap:8px;margin-block-start:18px;font-weight:800;font-size:.92rem;color:#0f766e}
+.card.aseel .go{color:#b2421c}
+footer{border-block-start:1px solid var(--line);padding-block:24px 40px;color:var(--muted);font-size:.82rem}
+@media (min-width:820px){.cards{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="tag">نماذج جاهزة</span>
+    <h1>موقعين كاملين، جاهزين للعرض</h1>
+    <p class="lead">نموذجان لموقعين بسيطين وسريعين: مطعم مشويات وعيادة أسنان. تصميم عربي RTL، يفتح على الموبايل الأول، وزر واتساب شغال في كل صفحة.</p>
+  </header>
+
+  <div class="cards">
+    <a class="card aseel" href="restaurant/">
+      <img src="restaurant/assets/hero.webp" alt="مطعم الأصيل — مشويات على الفحم" width="1800" height="1000">
+      <div class="card-body">
+        <h2>مطعم الأصيل</h2>
+        <p>مشويات مصرية على الفحم — منيو بأسعار وأقسام، معرض صور، خريطة، وزر طلب على واتساب.</p>
+        <div class="chips"><span class="chip">عربي + إنجليزي</span><span class="chip">منيو بالأسعار</span><span class="chip">طلب على واتساب</span></div>
+        <span class="go">افتح الموقع ←</span>
+      </div>
+    </a>
+    <a class="card" href="clinic/">
+      <img src="clinic/assets/hero.webp" alt="عيادة سمايل — طب الأسنان" width="1600" height="1100">
+      <div class="card-body">
+        <h2>عيادة سمايل</h2>
+        <p>عيادة أسنان — خدمات، فريق، نموذج حجز بيبعت رسالة واتساب جاهزة، وخريطة ومواعيد.</p>
+        <div class="chips"><span class="chip">خدمات وفريق</span><span class="chip">نموذج حجز</span><span class="chip">حجز على واتساب</span></div>
+        <span class="go">افتح الموقع ←</span>
+      </div>
+    </a>
+  </div>
+
+  <footer>نماذج عرض — الأسماء والأسعار وأرقام التليفون توضيحية. الصور من Pexels (استخدام حر).</footer>
+</div>
+</body>
+</html>
